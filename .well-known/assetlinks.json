@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.dylllz90.twa",
+        "sha256_cert_fingerprints": ["C1:F3:8F:C8:71:A0:A2:2E:E2:A8:58:7D:C0:B4:9C:F8:72:31:0A:00:34:01:A4:A7:84:C2:9A:03:27:5F:41:9F"]
+      }
+    }]
